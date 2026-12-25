@@ -20,3 +20,7 @@ npm run dev
 PeerJS's public server introduces players to each other; game data then goes directly between browsers, or through a relay when a network blocks that. The host's game is saved in their browser, so the room can be resumed there.
 
 To try it alone, open the site in two tabs and join from the second one.
+
+## Hosting
+
+Every push to `main` runs the tests and publishes the site to GitHub Pages. This needs **Settings → Pages → Source** set to **GitHub Actions** once.
